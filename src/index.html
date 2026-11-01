@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>学伴 StudyMate</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-logo">学</div>
+      <div class="brand-text"><b>学伴</b><span>StudyMate · 初中学习助手</span></div>
+    </div>
+    <nav class="nav" id="nav">
+      <button class="nav-item active" data-view="today">🏠 <span>今日</span></button>
+      <button class="nav-item" data-view="mistakes">📕 <span>错题本</span></button>
+      <button class="nav-item" data-view="review">🔄 <span>复习</span></button>
+      <button class="nav-item" data-view="reference">📚 <span>速查</span></button>
+      <button class="nav-item" data-view="ai">💡 <span>问 AI</span></button>
+      <button class="nav-item" data-view="settings">⚙️ <span>设置</span></button>
+    </nav>
+    <div class="sidebar-foot">🔒 数据仅保存在本机</div>
+  </aside>
+
+  <main class="main">
+    <!-- ================= 今日 ================= -->
+    <section id="view-today" class="view active">
+      <header class="view-head">
+        <div>
+          <h1 id="today-date">…</h1>
+          <p class="view-sub" id="today-hello">…</p>
+        </div>
+        <div class="streak" id="streak-badge">🔥 0 天</div>
+      </header>
+
+      <div class="stat-grid" id="stat-grid"></div>
+
+      <div class="today-grid">
+        <div class="panel tasks-panel">
+          <div class="panel-title">📝 今日任务</div>
+          <form id="task-form" class="task-form">
+            <input id="task-title" class="input" placeholder="要做的事，比如：数学作业第 3 页" maxlength="60">
+            <select id="task-subject" class="select"></select>
+            <select id="task-minutes" class="select">
+              <option value="25">25 分钟</option>
+              <option value="15">15 分钟</option>
+              <option value="45">45 分钟</option>
+              <option value="60">60 分钟</option>
+            </select>
+            <button type="submit" class="btn primary">添加</button>
+          </form>
+          <div id="task-list" class="task-list"></div>
+        </div>
+
+        <div class="panel focus-panel">
+          <div class="panel-title">🍅 番茄专注</div>
+          <div class="focus-config">
+            <select id="focus-duration" class="select">
+              <option value="25">25 分钟</option>
+              <option value="15">15 分钟</option>
+              <option value="45">45 分钟</option>
+            </select>
+            <select id="focus-task" class="select grow"><option value="">不关联任务</option></select>
+          </div>
+          <div class="focus-timer" id="focus-timer">25:00</div>
+          <div class="focus-actions">
+            <button id="focus-start" class="btn primary">开始专注</button>
+            <button id="focus-reset" class="btn ghost">重置</button>
+          </div>
+          <p class="focus-tip" id="focus-tip">选一个任务开始吧，完成会自动打卡 🍅</p>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">📊 本周专注（分钟）</div>
+        <div id="week-chart" class="week-chart"></div>
+      </div>
+    </section>
+
+    <!-- ================= 错题本 ================= -->
+    <section id="view-mistakes" class="view">
+      <header class="view-head">
+        <div>
+          <h1>错题本</h1>
+          <p class="view-sub">把做错的题收进来，按计划重练，直到真正掌握</p>
+        </div>
+        <button id="btn-add-mistake" class="btn primary">＋ 添加错题</button>
+      </header>
+      <div class="toolbar">
+        <div class="chip-row" id="mistake-subject-chips"></div>
+        <div class="toolbar-right">
+          <select id="mistake-mastery" class="select">
+            <option value="">全部状态</option>
+            <option value="未掌握">未掌握</option>
+            <option value="巩固中">巩固中</option>
+            <option value="已掌握">已掌握</option>
+          </select>
+          <input id="mistake-search" class="input" placeholder="搜题目 / 标签 / 来源…">
+        </div>
+      </div>
+      <div id="mistake-list" class="card-list"></div>
+    </section>
+
+    <!-- ================= 复习 ================= -->
+    <section id="view-review" class="view">
+      <header class="view-head">
+        <div>
+          <h1>复习</h1>
+          <p class="view-sub">按遗忘曲线安排：记得牢的多隔几天再见，忘了的明天就来</p>
+        </div>
+        <button id="btn-add-card" class="btn ghost">＋ 自定义卡片</button>
+      </header>
+      <div class="chip-row" id="deck-tabs"></div>
+      <div id="review-player"></div>
+      <div class="review-foot" id="review-foot"></div>
+      <details class="panel manage-panel">
+        <summary>🗂 管理卡片库</summary>
+        <div class="manage-actions">
+          <button id="btn-reseed" class="btn ghost small">恢复内置内容</button>
+          <span class="muted" id="card-stats-text"></span>
+        </div>
+        <div id="card-manage-list" class="card-manage-list"></div>
+      </details>
+    </section>
+
+    <!-- ================= 速查 ================= -->
+    <section id="view-reference" class="view">
+      <header class="view-head">
+        <div>
+          <h1>学科速查</h1>
+          <p class="view-sub">常用公式、常量与语法，考前翻一翻</p>
+        </div>
+      </header>
+      <div class="chip-row" id="ref-tabs"></div>
+      <div id="ref-content" class="ref-content"></div>
+    </section>
+
+    <!-- ================= 问 AI ================= -->
+    <section id="view-ai" class="view">
+      <header class="view-head">
+        <div>
+          <h1>问 AI 学伴老师</h1>
+          <p class="view-sub">默认引导模式：启发你自己想明白，不轻易给答案</p>
+        </div>
+        <button id="btn-clear-chat" class="btn ghost">清空对话</button>
+      </header>
+      <div id="ai-setup-banner" class="setup-banner hidden">
+        还没有配置 AI 服务 —— 去 <b>设置</b> 页填入服务地址、API Key 和模型名即可使用
+      </div>
+      <div id="ai-chat" class="chat"></div>
+      <div class="composer">
+        <div class="composer-row">
+          <select id="ai-subject" class="select"></select>
+          <div class="mode-toggle" id="mode-toggle">
+            <button class="mode-btn active" data-mode="guide">🧭 引导模式</button>
+            <button class="mode-btn" data-mode="explain">📖 讲解模式</button>
+          </div>
+        </div>
+        <div class="composer-row">
+          <textarea id="ai-input" class="input" rows="3" placeholder="把不懂的题目或知识点发给学伴老师…（截图里的题目可以打字输进来）"></textarea>
+          <button id="ai-send" class="btn primary">发送</button>
+        </div>
+        <p class="disclaimer">⚠️ AI 的回答可能出错，重要知识点请以教材和老师讲的为准</p>
+      </div>
+    </section>
+
+    <!-- ================= 设置 ================= -->
+    <section id="view-settings" class="view">
+      <header class="view-head">
+        <div>
+          <h1>设置</h1>
+          <p class="view-sub">AI 服务配置与数据备份</p>
+        </div>
+      </header>
+
+      <div class="panel">
+        <div class="panel-title">🤖 AI 服务（OpenAI 兼容接口）</div>
+        <div class="form-grid">
+          <label>服务地址 Base URL</label>
+          <input id="cfg-base-url" class="input" placeholder="例：https://ark.cn-beijing.volces.com/api/v3（豆包）或 https://api.deepseek.com">
+          <label>API Key</label>
+          <input id="cfg-api-key" class="input" type="password" placeholder="留空表示不修改已保存的 Key">
+          <label>模型名称</label>
+          <input id="cfg-model" class="input" placeholder="例：doubao-seed-1-6 / deepseek-chat，以服务商控制台为准">
+          <label>默认问答模式</label>
+          <select id="cfg-mode" class="select">
+            <option value="guide">引导模式（先不给答案）</option>
+            <option value="explain">讲解模式（含答案）</option>
+          </select>
+        </div>
+        <div class="form-actions">
+          <button id="btn-save-ai" class="btn primary">保存配置</button>
+          <button id="btn-test-ai" class="btn ghost">测试连接</button>
+          <span id="ai-test-result" class="muted"></span>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">💾 数据备份</div>
+        <p class="muted">把错题、卡片、任务与专注记录导出成一个 JSON 文件；换电脑或重装后可导入恢复。</p>
+        <div class="form-actions">
+          <button id="btn-export" class="btn primary">导出数据</button>
+          <button id="btn-import" class="btn ghost">导入数据（会覆盖当前数据）</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-title">ℹ️ 关于</div>
+        <p class="muted" id="about-text">学伴 StudyMate v0.1.0 —— 错题本、间隔复习、学习计划打卡、学科速查与 AI 讲解。</p>
+        <p class="muted">🔒 隐私说明：所有学习数据都保存在这台电脑上，不上传任何服务器；API Key 仅保存在本机配置文件中，仅用于直连你选择的 AI 服务。</p>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+
+<script src="js/app.js"></script>
+<script src="js/today.js"></script>
+<script src="js/mistakes.js"></script>
+<script src="js/review.js"></script>
+<script src="js/reference.js"></script>
+<script src="js/ai.js"></script>
+<script src="js/settings.js"></script>
+</body>
+</html>

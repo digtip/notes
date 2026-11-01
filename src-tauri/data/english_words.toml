@@ -1,0 +1,821 @@
+# 初中英语高频词（内置词库，可在界面中继续自定义补充）
+
+[[word]]
+w = "ability"
+pos = "n."
+zh = "能力，才能"
+
+[[word]]
+w = "able"
+pos = "adj."
+zh = "能够的，有能力的"
+
+[[word]]
+w = "accept"
+pos = "v."
+zh = "接受"
+
+[[word]]
+w = "achieve"
+pos = "v."
+zh = "实现，达到（目标）"
+
+[[word]]
+w = "active"
+pos = "adj."
+zh = "积极的，活跃的"
+
+[[word]]
+w = "activity"
+pos = "n."
+zh = "活动"
+
+[[word]]
+w = "advice"
+pos = "n."
+zh = "建议，劝告（不可数）"
+
+[[word]]
+w = "advise"
+pos = "v."
+zh = "建议，劝告"
+
+[[word]]
+w = "afford"
+pos = "v."
+zh = "负担得起（钱/时间）"
+
+[[word]]
+w = "agree"
+pos = "v."
+zh = "同意，赞成"
+
+[[word]]
+w = "ancient"
+pos = "adj."
+zh = "古代的，古老的"
+
+[[word]]
+w = "angry"
+pos = "adj."
+zh = "生气的，愤怒的"
+
+[[word]]
+w = "announce"
+pos = "v."
+zh = "宣布，宣告"
+
+[[word]]
+w = "appear"
+pos = "v."
+zh = "出现；显得"
+
+[[word]]
+w = "arrive"
+pos = "v."
+zh = "到达"
+
+[[word]]
+w = "attend"
+pos = "v."
+zh = "出席，参加"
+
+[[word]]
+w = "avoid"
+pos = "v."
+zh = "避免，避开"
+
+[[word]]
+w = "become"
+pos = "v."
+zh = "变成，成为"
+
+[[word]]
+w = "behavior"
+pos = "n."
+zh = "行为，举止"
+
+[[word]]
+w = "believe"
+pos = "v."
+zh = "相信，认为"
+
+[[word]]
+w = "belong"
+pos = "v."
+zh = "属于（belong to）"
+
+[[word]]
+w = "brave"
+pos = "adj."
+zh = "勇敢的"
+
+[[word]]
+w = "bright"
+pos = "adj."
+zh = "明亮的；聪明的"
+
+[[word]]
+w = "calm"
+pos = "adj."
+zh = "平静的，镇静的"
+
+[[word]]
+w = "careful"
+pos = "adj."
+zh = "小心的，仔细的"
+
+[[word]]
+w = "celebrate"
+pos = "v."
+zh = "庆祝"
+
+[[word]]
+w = "certain"
+pos = "adj."
+zh = "确定的；某一个"
+
+[[word]]
+w = "chance"
+pos = "n."
+zh = "机会；可能性"
+
+[[word]]
+w = "chemistry"
+pos = "n."
+zh = "化学"
+
+[[word]]
+w = "choose"
+pos = "v."
+zh = "选择（过去式 chose）"
+
+[[word]]
+w = "comfortable"
+pos = "adj."
+zh = "舒适的，舒服的"
+
+[[word]]
+w = "communicate"
+pos = "v."
+zh = "交流，沟通"
+
+[[word]]
+w = "competition"
+pos = "n."
+zh = "比赛，竞争"
+
+[[word]]
+w = "complete"
+pos = "v./adj."
+zh = "完成；完整的"
+
+[[word]]
+w = "concentrate"
+pos = "v."
+zh = "专心，集中（注意力）"
+
+[[word]]
+w = "confident"
+pos = "adj."
+zh = "自信的"
+
+[[word]]
+w = "connect"
+pos = "v."
+zh = "连接，联系"
+
+[[word]]
+w = "consider"
+pos = "v."
+zh = "考虑；认为"
+
+[[word]]
+w = "convenient"
+pos = "adj."
+zh = "方便的，便利的"
+
+[[word]]
+w = "correct"
+pos = "adj./v."
+zh = "正确的；改正"
+
+[[word]]
+w = "create"
+pos = "v."
+zh = "创造，创作"
+
+[[word]]
+w = "culture"
+pos = "n."
+zh = "文化"
+
+[[word]]
+w = "custom"
+pos = "n."
+zh = "习俗，习惯"
+
+[[word]]
+w = "dangerous"
+pos = "adj."
+zh = "危险的"
+
+[[word]]
+w = "decide"
+pos = "v."
+zh = "决定"
+
+[[word]]
+w = "deliver"
+pos = "v."
+zh = "递送，投递"
+
+[[word]]
+w = "depend"
+pos = "v."
+zh = "依靠，取决于（depend on）"
+
+[[word]]
+w = "describe"
+pos = "v."
+zh = "描述，描写"
+
+[[word]]
+w = "design"
+pos = "v./n."
+zh = "设计；图样"
+
+[[word]]
+w = "develop"
+pos = "v."
+zh = "发展，开发；冲洗（照片）"
+
+[[word]]
+w = "dictionary"
+pos = "n."
+zh = "词典"
+
+[[word]]
+w = "different"
+pos = "adj."
+zh = "不同的（be different from）"
+
+[[word]]
+w = "difficult"
+pos = "adj."
+zh = "困难的"
+
+[[word]]
+w = "discover"
+pos = "v."
+zh = "发现"
+
+[[word]]
+w = "discuss"
+pos = "v."
+zh = "讨论"
+
+[[word]]
+w = "disease"
+pos = "n."
+zh = "疾病"
+
+[[word]]
+w = "distance"
+pos = "n."
+zh = "距离"
+
+[[word]]
+w = "education"
+pos = "n."
+zh = "教育"
+
+[[word]]
+w = "encourage"
+pos = "v."
+zh = "鼓励"
+
+[[word]]
+w = "energy"
+pos = "n."
+zh = "能量；精力"
+
+[[word]]
+w = "environment"
+pos = "n."
+zh = "环境"
+
+[[word]]
+w = "especially"
+pos = "adv."
+zh = "尤其，特别"
+
+[[word]]
+w = "excellent"
+pos = "adj."
+zh = "极好的，优秀的"
+
+[[word]]
+w = "experience"
+pos = "n."
+zh = "经历，经验"
+
+[[word]]
+w = "experiment"
+pos = "n."
+zh = "实验"
+
+[[word]]
+w = "explain"
+pos = "v."
+zh = "解释，说明"
+
+[[word]]
+w = "express"
+pos = "v."
+zh = "表达；快速的"
+
+[[word]]
+w = "fail"
+pos = "v."
+zh = "失败；不及格"
+
+[[word]]
+w = "familiar"
+pos = "adj."
+zh = "熟悉的（be familiar with）"
+
+[[word]]
+w = "famous"
+pos = "adj."
+zh = "著名的（be famous for）"
+
+[[word]]
+w = "favorite"
+pos = "adj./n."
+zh = "最喜欢的（事物）"
+
+[[word]]
+w = "festival"
+pos = "n."
+zh = "节日"
+
+[[word]]
+w = "foreign"
+pos = "adj."
+zh = "外国的"
+
+[[word]]
+w = "friendly"
+pos = "adj."
+zh = "友好的（be friendly to）"
+
+[[word]]
+w = "graduate"
+pos = "v."
+zh = "毕业"
+
+[[word]]
+w = "grammar"
+pos = "n."
+zh = "语法"
+
+[[word]]
+w = "healthy"
+pos = "adj."
+zh = "健康的"
+
+[[word]]
+w = "hobby"
+pos = "n."
+zh = "爱好"
+
+[[word]]
+w = "honest"
+pos = "adj."
+zh = "诚实的"
+
+[[word]]
+w = "imagine"
+pos = "v."
+zh = "想象"
+
+[[word]]
+w = "immediately"
+pos = "adv."
+zh = "立即，马上"
+
+[[word]]
+w = "improve"
+pos = "v."
+zh = "改进，提高"
+
+[[word]]
+w = "include"
+pos = "v."
+zh = "包括，包含"
+
+[[word]]
+w = "increase"
+pos = "v."
+zh = "增加，增长"
+
+[[word]]
+w = "influence"
+pos = "n./v."
+zh = "影响"
+
+[[word]]
+w = "interest"
+pos = "n."
+zh = "兴趣（be interested in）"
+
+[[word]]
+w = "introduce"
+pos = "v."
+zh = "介绍；引进"
+
+[[word]]
+w = "invite"
+pos = "v."
+zh = "邀请"
+
+[[word]]
+w = "journey"
+pos = "n."
+zh = "旅行，旅程"
+
+[[word]]
+w = "knowledge"
+pos = "n."
+zh = "知识"
+
+[[word]]
+w = "language"
+pos = "n."
+zh = "语言"
+
+[[word]]
+w = "manage"
+pos = "v."
+zh = "设法做到；管理"
+
+[[word]]
+w = "market"
+pos = "n."
+zh = "市场"
+
+[[word]]
+w = "medicine"
+pos = "n."
+zh = "药；医学"
+
+[[word]]
+w = "memory"
+pos = "n."
+zh = "记忆；回忆"
+
+[[word]]
+w = "mention"
+pos = "v."
+zh = "提到，说起"
+
+[[word]]
+w = "message"
+pos = "n."
+zh = "消息，信息"
+
+[[word]]
+w = "natural"
+pos = "adj."
+zh = "自然的；天生的"
+
+[[word]]
+w = "necessary"
+pos = "adj."
+zh = "必要的，必需的"
+
+[[word]]
+w = "nervous"
+pos = "adj."
+zh = "紧张的"
+
+[[word]]
+w = "notice"
+pos = "v./n."
+zh = "注意到；通知"
+
+[[word]]
+w = "opportunity"
+pos = "n."
+zh = "机会，时机"
+
+[[word]]
+w = "organize"
+pos = "v."
+zh = "组织，整理"
+
+[[word]]
+w = "patient"
+pos = "adj./n."
+zh = "耐心的；病人"
+
+[[word]]
+w = "peaceful"
+pos = "adj."
+zh = "和平的，安宁的"
+
+[[word]]
+w = "perhaps"
+pos = "adv."
+zh = "也许，可能"
+
+[[word]]
+w = "physics"
+pos = "n."
+zh = "物理学"
+
+[[word]]
+w = "pollution"
+pos = "n."
+zh = "污染"
+
+[[word]]
+w = "popular"
+pos = "adj."
+zh = "受欢迎的，流行的"
+
+[[word]]
+w = "practice"
+pos = "n./v."
+zh = "练习；实践"
+
+[[word]]
+w = "prepare"
+pos = "v."
+zh = "准备（prepare for）"
+
+[[word]]
+w = "prevent"
+pos = "v."
+zh = "阻止，预防（prevent ... from）"
+
+[[word]]
+w = "proud"
+pos = "adj."
+zh = "自豪的（be proud of）"
+
+[[word]]
+w = "realize"
+pos = "v."
+zh = "意识到；实现"
+
+[[word]]
+w = "receive"
+pos = "v."
+zh = "收到，接收"
+
+[[word]]
+w = "refuse"
+pos = "v."
+zh = "拒绝"
+
+[[word]]
+w = "relax"
+pos = "v."
+zh = "放松，松弛"
+
+[[word]]
+w = "remain"
+pos = "v."
+zh = "保持；剩余"
+
+[[word]]
+w = "remember"
+pos = "v."
+zh = "记得，记住"
+
+[[word]]
+w = "repair"
+pos = "v."
+zh = "修理"
+
+[[word]]
+w = "repeat"
+pos = "v."
+zh = "重复，重说"
+
+[[word]]
+w = "reply"
+pos = "v./n."
+zh = "回答，答复"
+
+[[word]]
+w = "report"
+pos = "n./v."
+zh = "报告，汇报"
+
+[[word]]
+w = "research"
+pos = "n./v."
+zh = "研究，调查"
+
+[[word]]
+w = "result"
+pos = "n."
+zh = "结果；成绩（as a result）"
+
+[[word]]
+w = "review"
+pos = "v./n."
+zh = "复习；评论"
+
+[[word]]
+w = "satisfy"
+pos = "v."
+zh = "使满意（be satisfied with）"
+
+[[word]]
+w = "science"
+pos = "n."
+zh = "科学"
+
+[[word]]
+w = "secret"
+pos = "n./adj."
+zh = "秘密（的）"
+
+[[word]]
+w = "seldom"
+pos = "adv."
+zh = "很少，不常"
+
+[[word]]
+w = "separate"
+pos = "adj./v."
+zh = "单独的；分开"
+
+[[word]]
+w = "serious"
+pos = "adj."
+zh = "严肃的；严重的"
+
+[[word]]
+w = "service"
+pos = "n."
+zh = "服务"
+
+[[word]]
+w = "share"
+pos = "v."
+zh = "分享，共享"
+
+[[word]]
+w = "shy"
+pos = "adj."
+zh = "害羞的"
+
+[[word]]
+w = "silence"
+pos = "n."
+zh = "寂静，沉默"
+
+[[word]]
+w = "similar"
+pos = "adj."
+zh = "相似的（be similar to）"
+
+[[word]]
+w = "situation"
+pos = "n."
+zh = "情况，形势"
+
+[[word]]
+w = "society"
+pos = "n."
+zh = "社会"
+
+[[word]]
+w = "spread"
+pos = "v."
+zh = "传播，展开"
+
+[[word]]
+w = "succeed"
+pos = "v."
+zh = "成功（succeed in doing）"
+
+[[word]]
+w = "suggest"
+pos = "v."
+zh = "建议；暗示"
+
+[[word]]
+w = "support"
+pos = "v./n."
+zh = "支持，支撑"
+
+[[word]]
+w = "suppose"
+pos = "v."
+zh = "猜想；应该"
+
+[[word]]
+w = "surprise"
+pos = "n./v."
+zh = "惊讶（的事）"
+
+[[word]]
+w = "technology"
+pos = "n."
+zh = "技术"
+
+[[word]]
+w = "temperature"
+pos = "n."
+zh = "温度，气温"
+
+[[word]]
+w = "terrible"
+pos = "adj."
+zh = "可怕的，糟糕的"
+
+[[word]]
+w = "thankful"
+pos = "adj."
+zh = "感激的"
+
+[[word]]
+w = "together"
+pos = "adv."
+zh = "一起，共同"
+
+[[word]]
+w = "traffic"
+pos = "n."
+zh = "交通"
+
+[[word]]
+w = "translate"
+pos = "v."
+zh = "翻译"
+
+[[word]]
+w = "travel"
+pos = "v./n."
+zh = "旅行"
+
+[[word]]
+w = "treasure"
+pos = "n./v."
+zh = "财富，宝藏；珍视"
+
+[[word]]
+w = "understand"
+pos = "v."
+zh = "理解，明白"
+
+[[word]]
+w = "universe"
+pos = "n."
+zh = "宇宙"
+
+[[word]]
+w = "usual"
+pos = "adj."
+zh = "通常的（as usual）"
+
+[[word]]
+w = "valuable"
+pos = "adj."
+zh = "宝贵的，有价值的"
+
+[[word]]
+w = "various"
+pos = "adj."
+zh = "各种各样的"
+
+[[word]]
+w = "victory"
+pos = "n."
+zh = "胜利"
+
+[[word]]
+w = "weather"
+pos = "n."
+zh = "天气"
+
+[[word]]
+w = "whether"
+pos = "conj."
+zh = "是否（whether ... or not）"
+
+[[word]]
+w = "wonderful"
+pos = "adj."
+zh = "精彩的，极好的"
+
+[[word]]
+w = "worry"
+pos = "v./n."
+zh = "担心，担忧（worry about）"
