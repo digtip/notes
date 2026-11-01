@@ -59,7 +59,8 @@ body {
 }
 
 .brand-text b { display: block; font-size: 17px; }
-.brand-text span { display: block; font-size: 11px; color: var(--gray-500); margin-top: 2px; }
+.brand-text .brand-en { display: block; font-size: 12px; font-weight: 600; color: var(--primary-deep); letter-spacing: 0.4px; margin-top: 1px; }
+.brand-text .brand-zh { display: block; font-size: 11px; color: var(--gray-500); margin-top: 1px; }
 
 .nav { display: flex; flex-direction: column; gap: 6px; flex: 1; }
 
