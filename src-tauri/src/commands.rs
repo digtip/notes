@@ -147,6 +147,11 @@ pub fn list_tasks(state: State<'_, AppState>, date: String) -> CmdResult<Vec<Tas
 }
 
 #[tauri::command]
+pub fn list_open_tasks(state: State<'_, AppState>) -> CmdResult<Vec<Task>> {
+    state.db.list_open_tasks().map_err(err_str)
+}
+
+#[tauri::command]
 pub fn toggle_task(state: State<'_, AppState>, id: i64) -> CmdResult<Task> {
     state.db.toggle_task(id).map_err(err_str)
 }

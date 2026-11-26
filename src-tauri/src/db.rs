@@ -578,6 +578,15 @@ impl Database {
         Ok(rows.flatten().collect())
     }
 
+    /// 所有未完成任务（含今日与往日），供番茄钟关联选择
+    pub fn list_open_tasks(&self) -> Result<Vec<Task>> {
+        let conn = self.lock()?;
+        let sql = format!("SELECT {TASK_COLS} FROM tasks WHERE done=0 ORDER BY date DESC, id ASC");
+        let mut stmt = conn.prepare(&sql)?;
+        let rows = stmt.query_map([], row_task)?;
+        Ok(rows.flatten().collect())
+    }
+
     pub fn toggle_task(&self, id: i64) -> Result<Task> {
         let conn = self.lock()?;
         let sql = format!("SELECT {TASK_COLS} FROM tasks WHERE id=?1");
@@ -1008,6 +1017,28 @@ mod tests {
         assert_eq!(d.focus_minutes_today, 25);
         assert_eq!(d.week_focus.len(), 7);
         assert_eq!(d.week_focus.iter().sum::<f64>(), 25.0);
+    }
+
+    #[test]
+    fn open_tasks_across_days() {
+        let db = Database::open_in_memory().unwrap();
+        let today = today_str();
+        let past = "2020-01-01".to_string();
+        let t_old = db.add_task(&past, "往日未完成的卷子", "数学", 30).unwrap();
+        let t_today = db.add_task(&today, "今天的作业", "数学", 25).unwrap();
+        let t_done = db.add_task(&today, "已完成任务", "英语", 10).unwrap();
+        db.toggle_task(t_done).unwrap();
+
+        // list_open_tasks：所有未完成，今日在前、往日在后
+        let open = db.list_open_tasks().unwrap();
+        assert_eq!(open.len(), 2);
+        assert_eq!(open[0].id, t_today);
+        assert_eq!(open[1].id, t_old);
+        // list_tasks 仍只查指定日期（含已完成）
+        let today_list = db.list_tasks(&today).unwrap();
+        assert_eq!(today_list.len(), 2);
+        let past_list = db.list_tasks(&past).unwrap();
+        assert_eq!(past_list.len(), 1);
     }
 
     #[test]

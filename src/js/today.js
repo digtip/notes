@@ -98,16 +98,22 @@
         });
       });
     }
-    // 番茄钟的任务选择器同步
+    // 番茄钟的任务选择器同步（今日 + 往日未完成，分组显示）
     const sel = SM.$('#focus-task');
     const prev = sel.value;
+    const open = await SM.invoke('list_open_tasks', {});
+    const today = SM.todayStr();
+    const todayOpen = open.filter((t) => t.date === today);
+    const pastOpen = open.filter((t) => t.date < today);
+    const opt = (t) =>
+      `<option value="${t.id}">${SM.esc(t.title)}${t.date < today ? '（' + t.date.slice(5) + '）' : ''}</option>`;
     sel.innerHTML =
       '<option value="">不关联任务</option>' +
-      list
-        .filter((t) => !t.done)
-        .map((t) => `<option value="${t.id}">${SM.esc(t.title)}</option>`)
-        .join('');
-    if (prev && list.some((t) => !t.done && String(t.id) === prev)) sel.value = prev;
+      (todayOpen.length + pastOpen.length === 0
+        ? '<option value="" disabled>（先在上方添加今日任务）</option>'
+        : (todayOpen.length ? '<optgroup label="今日">' + todayOpen.map(opt).join('') + '</optgroup>' : '') +
+          (pastOpen.length ? '<optgroup label="往日未完成">' + pastOpen.map(opt).join('') + '</optgroup>' : ''));
+    if (prev && open.some((t) => String(t.id) === prev)) sel.value = prev;
   }
 
   function bindTaskForm() {

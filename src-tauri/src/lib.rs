@@ -54,6 +54,7 @@ pub fn run() {
             // 任务与专注
             commands::add_task,
             commands::list_tasks,
+            commands::list_open_tasks,
             commands::toggle_task,
             commands::delete_task,
             commands::inc_pomodoro,

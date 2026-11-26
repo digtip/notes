@@ -148,6 +148,10 @@
           { id: 1, date: today, title: '数学卷子第 3 页', subject: '数学', estMinutes: 30, done: true, doneAt: '', pomodoros: 1 },
           { id: 2, date: today, title: '背英语 Unit 5 单词', subject: '英语', estMinutes: 20, done: false, doneAt: '', pomodoros: 0 },
         ];
+      case 'list_open_tasks':
+        return [
+          { id: 2, date: today, title: '背英语 Unit 5 单词', subject: '英语', estMinutes: 20, done: false, doneAt: '', pomodoros: 0 },
+        ];
       case 'list_mistakes':
         return [
           { id: 1, subject: '数学', question: '解方程：3(x − 2) = x + 4，并检验。', myAnswer: 'x = 1', correctAnswer: 'x = 5', tags: '一元一次方程', source: '期中卷', reason: '移项没变号', mastery: '未掌握', reviewCount: 0, wrongCount: 2, nextReview: today, createdAt: '', updatedAt: '' },
