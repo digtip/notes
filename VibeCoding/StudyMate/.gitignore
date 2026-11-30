@@ -1,0 +1,21 @@
+# Rust
+/target
+**/src-tauri/target
+**/src-tauri/gen
+Cargo.lock.bak
+
+# Node
+node_modules
+npm-debug.log*
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+.idea
+*.swp
+
+# OS / 临时
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
