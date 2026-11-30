@@ -17,7 +17,10 @@
 
 ## 📦 预编译成品
 
-仓库 [`releases/`](releases/) 目录提供编译好的单文件 `studymate-v0.1.0.exe`（14.5MB），Windows 10/11 下载后双击即用、无需安装；自行从源码构建见下方命令。
+- 仓库 [`releases/`](releases/) 目录：单文件 `studymate-v0.1.0.exe`（14.5MB），Windows 10/11 下载后双击即用、无需安装
+- Gitee 发行版（Release）页：提供同版本 exe 附件下载，方便不动手源码直接取用
+
+自行从源码构建见下方命令。多平台（Linux/macOS）产物支持见 [更新日志 Roadmap](CHANGELOG.md)。
 
 ## 🛠 技术栈
 
@@ -43,7 +46,7 @@ npm run fmt
 npm run build        # tauri build（NSIS / MSI）
 ```
 
-要求：Rust stable、Node 18+、Windows / Linux（macOS 理论可编译，未验证）。
+要求：Rust stable、Node 18+。当前预编译成品仅 Windows（10/11，自带 WebView2）；Linux/macOS 支持见 [Roadmap](CHANGELOG.md)。
 
 ## 🤖 配置 AI（家长操作一次）
 
@@ -91,6 +94,10 @@ StudyMate/
 - 英语词表未附音标，重点是"认读 + 词义"，需要音标可在自定义卡片中补充；
 - 前端在无 Tauri 环境时自动进入**浏览器预览模式**（模拟数据），方便纯浏览器打开看界面；
 - 若升级后遇到页面资源加载异常，可尝试放宽 `tauri.conf.json` 中的 CSP（v0.1.0 未见此问题）。
+
+## 📋 更新日志
+
+版本迭代记录见 [CHANGELOG.md](CHANGELOG.md)（含 v0.1.0 完整变更清单与多平台构建 Roadmap）。
 
 ## License
 
