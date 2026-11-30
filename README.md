@@ -15,6 +15,10 @@
 | 💡 问 AI | 接入 OpenAI 兼容接口（豆包 / DeepSeek / Kimi / 通义等均可）；**引导模式**启发思考不轻易给答案，**讲解模式**分步讲解含答案 |
 | ⚙️ 设置 | AI 服务配置与连接测试，数据一键导出/导入（JSON 备份） |
 
+## 📦 预编译成品
+
+仓库 [`releases/`](releases/) 目录提供编译好的单文件 `studymate-v0.1.0.exe`（14.5MB），Windows 10/11 下载后双击即用、无需安装；自行从源码构建见下方命令。
+
 ## 🛠 技术栈
 
 - **Rust + Tauri 2** 桌面应用（与 SemTap / SecTermAudit 同技术栈）
